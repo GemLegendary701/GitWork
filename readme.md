@@ -1,1 +1,1 @@
-
+git init - инициализация git, git add - добавить файл, git commit -m text - закрепить изменение, git branch name - создать ветку, git switch name - перейти на ветку, git status - узнать статус, git log - история изменений
